@@ -1,0 +1,83 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "app/contracts/dependencies.json",
+ "type": "object",
+ "required": [
+  "schema",
+  "schema_version",
+  "source_doc",
+  "items"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.dependencies"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "source_doc": {
+   "type": "string"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "key",
+     "label",
+     "rel_path",
+     "bytes",
+     "sha256",
+     "features",
+     "source"
+    ],
+    "properties": {
+     "key": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "rel_path": {
+      "type": "string"
+     },
+     "bytes": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "sha256": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "features": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "process",
+        "face_mask",
+        "python_env"
+       ]
+      }
+     },
+     "source": {
+      "type": "object",
+      "required": [
+       "kind"
+      ]
+     },
+     "status": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

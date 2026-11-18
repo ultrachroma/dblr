@@ -1,0 +1,235 @@
+{
+ "schema": "deblur.real_fixtures",
+ "schema_version": 1,
+ "created_utc": "2026-11-11T19:03:54Z",
+ "rules": [
+  "READ-ONLY. Never copy into the repo or a worktree. Never write next to the RAWs.",
+  "Tests using these are marked @pytest.mark.realdata and are opt-in.",
+  "Paths are in the MAIN checkout (git-ignored data does not exist in worktrees). Override root with DEBLUR_REPO_ROOT.",
+  "If a file is missing or its size differs from 'bytes', skip the test with the reason (do not regenerate)."
+ ],
+ "repo_root": "<DBLR_ROOT>",
+ "frames": {
+  "_S5_8882": {
+   "orientation": "portrait flip 5, normal ISO, primary",
+   "files": [
+    {
+     "path": "<YOUR_RAW_FOLDER>\\_S5_8882.RW2",
+     "role": "raw_source_READ_ONLY",
+     "exists": true,
+     "bytes": 35952640,
+     "mtime_utc": "2026-11-05T00:37:14Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\inputs\\_S5_8882_view.npy",
+     "role": "view.npy equivalent",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:33:18Z",
+     "dtype": "float16",
+     "shape": "(6024,4016,3) for 8882"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\inputs\\_S5_8882_keep.npy",
+     "role": "keep.npy equivalent",
+     "exists": true,
+     "bytes": 48384896,
+     "mtime_utc": "2026-11-11T09:33:18Z",
+     "dtype": "float16"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\inputs\\_S5_8882_prep.json",
+     "role": "decode_info subset",
+     "exists": true,
+     "bytes": 350,
+     "mtime_utc": "2026-11-11T09:33:22Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\models\\mlwnet\\_S5_8882.npy",
+     "role": "mlwnet.npy equivalent",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:33:55Z",
+     "dtype": "float16"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\models\\miscfilter_RealBlur_J_win1280\\_S5_8882.npy",
+     "role": "misc.npy equivalent",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:34:22Z",
+     "dtype": "float16"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\models\\_S5_8882_tiles.json",
+     "role": "tiling stats",
+     "exists": true,
+     "bytes": 440,
+     "mtime_utc": "2026-11-11T09:34:22Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\hybrid\\_S5_8882_hybrid.npy",
+     "role": "v04 blended output (float16, blended in float32 then rounded)",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:34:38Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\hybrid\\_S5_8882_face_mask.png",
+     "role": "v04 auto face mask, 8-bit PNG (w*255+0.5); /255 -> float mask",
+     "exists": true,
+     "bytes": 120248,
+     "mtime_utc": "2026-11-11T09:34:38Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\dng\\_S5_8882_hybrid_v4.dng",
+     "role": "v04 DNG at defaults (amount 1). NOTE: embeds XMP template; app DNG must not (compare CFA + listed tags only)",
+     "exists": true,
+     "bytes": 48516376,
+     "mtime_utc": "2026-11-11T09:58:56Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\dng\\_S5_8882_hybrid_v4_a0.6_f0.8.dng",
+     "role": "v04 DNG overall 0.6 face 0.8 (face mask = png/255)",
+     "exists": true,
+     "bytes": 48516376,
+     "mtime_utc": "2026-11-11T10:56:02Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\dng\\_S5_8882_hybrid_v4_a0.4_f0.6.dng",
+     "role": "v04 DNG overall 0.4 face 0.6",
+     "exists": true,
+     "bytes": 48516376,
+     "mtime_utc": "2026-11-11T15:09:01Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\dng\\_S5_8882_hybrid_v4_a0.8_f1.dng",
+     "role": "v04 DNG overall 0.8 face 1.0",
+     "exists": true,
+     "bytes": 48516376,
+     "mtime_utc": "2026-11-11T15:09:15Z"
+    }
+   ]
+  },
+  "_S5_8401": {
+   "orientation": "landscape flip 0, extended ISO 50 (white 8447 < raw max 12632)",
+   "files": [
+    {
+     "path": "<YOUR_RAW_FOLDER>\\_S5_8401.RW2",
+     "role": "raw_source_READ_ONLY",
+     "exists": true,
+     "bytes": 35938304,
+     "mtime_utc": "2026-11-05T00:27:19Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\inputs\\_S5_8401_view.npy",
+     "role": "view.npy equivalent",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:38:11Z",
+     "dtype": "float16",
+     "shape": "(6024,4016,3) for 8882"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\inputs\\_S5_8401_keep.npy",
+     "role": "keep.npy equivalent",
+     "exists": true,
+     "bytes": 48384896,
+     "mtime_utc": "2026-11-11T09:38:11Z",
+     "dtype": "float16"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\inputs\\_S5_8401_prep.json",
+     "role": "decode_info subset",
+     "exists": true,
+     "bytes": 402,
+     "mtime_utc": "2026-11-11T09:38:14Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\models\\mlwnet\\_S5_8401.npy",
+     "role": "mlwnet.npy equivalent",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:38:46Z",
+     "dtype": "float16"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\models\\miscfilter_RealBlur_J_win1280\\_S5_8401.npy",
+     "role": "misc.npy equivalent",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:39:19Z",
+     "dtype": "float16"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\models\\_S5_8401_tiles.json",
+     "role": "tiling stats",
+     "exists": true,
+     "bytes": 439,
+     "mtime_utc": "2026-11-11T09:39:19Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\hybrid\\_S5_8401_hybrid.npy",
+     "role": "v04 blended output (float16, blended in float32 then rounded)",
+     "exists": true,
+     "bytes": 145154432,
+     "mtime_utc": "2026-11-11T09:39:25Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\hybrid\\_S5_8401_face_mask.png",
+     "role": "v04 auto face mask, 8-bit PNG (w*255+0.5); /255 -> float mask",
+     "exists": true,
+     "bytes": 117000,
+     "mtime_utc": "2026-11-11T09:39:26Z"
+    },
+    {
+     "path": "<DBLR_ROOT>\\v04\\out\\dng\\_S5_8401_hybrid_v4.dng",
+     "role": "v04 DNG at defaults (amount 1). NOTE: embeds XMP template; app DNG must not (compare CFA + listed tags only)",
+     "exists": true,
+     "bytes": 48516420,
+     "mtime_utc": "2026-11-11T09:59:58Z"
+    }
+   ]
+  }
+ },
+ "other": [
+  {
+   "path": "C:\\ProgramData\\Adobe\\CameraRaw\\CameraProfiles\\Adobe Standard\\Panasonic DC-S5 Adobe Standard.dcp",
+   "role": "Adobe Standard DCP for DC-S5 (embedded by dng_v4)",
+   "exists": true,
+   "bytes": 120692,
+   "mtime_utc": "2026-08-21T03:40:19Z"
+  },
+  {
+   "path": "<DBLR_ROOT>\\v03\\motion_cmp\\rw2_exif.py",
+   "role": "EXIF reader/writer used by dng_v4 (needs PIL)",
+   "exists": true,
+   "bytes": 3323,
+   "mtime_utc": "2026-11-10T22:30:22Z"
+  },
+  {
+   "path": "<DBLR_ROOT>\\v03\\motion_cmp\\facemask.py",
+   "role": "face parsing used by chain_v4.face_mask",
+   "exists": true,
+   "bytes": 2236,
+   "mtime_utc": "2026-11-10T20:43:20Z"
+  },
+  {
+   "path": "<DBLR_ROOT>\\tool\\batch\\acs_list.json",
+   "role": "v04 frame list (app must NOT depend on it; spec: nothing hard-coded)",
+   "exists": true,
+   "bytes": 57667,
+   "mtime_utc": "2026-11-06T12:21:36Z"
+  }
+ ],
+ "camera_raw_parity": {
+  "bar": "dE2000 mean <= 0.6 DNG vs RW2 in Camera Raw (v04)",
+  "tools": [
+   "v04\\render_ctl.jsx",
+   "v04\\run_jsx.ps1",
+   "v04\\render_cfg.json",
+   "v04\\eval_render.py"
+  ],
+  "note": "Drives Photoshop/Camera Raw: USER-attended, manual, never kill/restart Photoshop."
+ }
+}

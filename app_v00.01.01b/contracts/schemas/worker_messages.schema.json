@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Worker child -> parent, one JSON object per stdout line",
+ "type": "object",
+ "required": [
+  "v",
+  "kind",
+  "elapsed_s"
+ ],
+ "properties": {
+  "v": {
+   "const": 1
+  },
+  "kind": {
+   "enum": [
+    "progress",
+    "log",
+    "done",
+    "error",
+    "cancelled"
+   ]
+  },
+  "stage": {
+   "enum": [
+    "decode",
+    "mlwnet",
+    "misc",
+    "face_mask",
+    "ready",
+    null
+   ]
+  },
+  "fraction": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "minimum": 0,
+   "maximum": 1
+  },
+  "elapsed_s": {
+   "type": "number"
+  },
+  "message": {
+   "type": "string"
+  },
+  "payload": {
+   "type": "object"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# Working-instruction files are never part of an archive or distribution.
+AGENTS.md export-ignore
+CLAUDE.md export-ignore
+CLAUDE.local.md export-ignore
+.claude export-ignore
+.worktrees export-ignore

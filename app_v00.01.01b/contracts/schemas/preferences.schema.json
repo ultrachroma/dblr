@@ -1,0 +1,105 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<app_dir>/preferences.json (no image data)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "schema_version",
+  "app_version",
+  "default_params"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.preferences"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "app_version": {
+   "type": "string"
+  },
+  "default_params": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "overall_amount",
+    "face_amount",
+    "detail_sigma_px",
+    "gain_cap",
+    "highlight_fade_start",
+    "highlight_fade_end",
+    "shadow_fade_start",
+    "shadow_fade_end"
+   ],
+   "properties": {
+    "overall_amount": {
+     "type": "number",
+     "minimum": 0
+    },
+    "face_amount": {
+     "type": "number",
+     "minimum": 0
+    },
+    "detail_sigma_px": {
+     "type": "number",
+     "minimum": 0
+    },
+    "gain_cap": {
+     "type": "number",
+     "exclusiveMinimum": 1
+    },
+    "highlight_fade_start": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "highlight_fade_end": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "shadow_fade_start": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "shadow_fade_end": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    }
+   },
+   "description": "params.GainParams; invariant start < end for both fades (checked in code)"
+  },
+  "navigator_size_px": {
+   "type": "integer",
+   "minimum": 64,
+   "maximum": 1024
+  },
+  "overlay_colour": {
+   "type": "string",
+   "pattern": "^#[0-9A-Fa-f]{6}$"
+  },
+  "overlay_opacity": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1
+  },
+  "overlay_visible": {
+   "type": "boolean"
+  },
+  "show_navigator": {
+   "type": "boolean"
+  },
+  "show_inset": {
+   "type": "boolean"
+  },
+  "show_full": {
+   "type": "boolean"
+  },
+  "link_pan_zoom": {
+   "type": "boolean"
+  }
+ }
+}

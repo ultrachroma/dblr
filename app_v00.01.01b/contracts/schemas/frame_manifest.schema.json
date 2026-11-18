@@ -1,0 +1,80 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<frame>/frame_manifest.json, written LAST on commit",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "schema_version",
+  "app_version",
+  "contract_version",
+  "raw_path",
+  "raw_bytes",
+  "raw_mtime_utc",
+  "created_utc",
+  "state",
+  "files"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.frame"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "app_version": {
+   "type": "string"
+  },
+  "contract_version": {
+   "type": "string"
+  },
+  "raw_path": {
+   "type": "string"
+  },
+  "raw_bytes": {
+   "type": "integer"
+  },
+  "raw_mtime_utc": {
+   "type": "string"
+  },
+  "created_utc": {
+   "type": "string"
+  },
+  "cleared_utc": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "state": {
+   "enum": [
+    "complete",
+    "cache_cleared"
+   ]
+  },
+  "files": {
+   "type": "object",
+   "description": "file name -> {bytes, dtype, shape}; model outputs omitted when state = cache_cleared",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "bytes"
+    ],
+    "properties": {
+     "bytes": {
+      "type": "integer"
+     },
+     "dtype": {
+      "type": "string"
+     },
+     "shape": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  }
+ }
+}

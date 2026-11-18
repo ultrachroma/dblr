@@ -1,0 +1,32 @@
+# Downloaded third-party material and local state: never committed
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+v03/motion_cmp/repos/
+v03/motion_cmp/weights/
+weights/
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+*.dcp
+*.npy
+*.npz
+*.zip
+# user photos and outputs
+*.rw2
+*.dng
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*_deblur/
+# local working-instruction files are never part of this repository
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.worktrees/

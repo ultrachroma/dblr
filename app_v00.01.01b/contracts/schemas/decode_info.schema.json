@@ -1,0 +1,128 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<frame>/decode_info.json (worker output; superset of v04 <b>_prep.json)",
+ "type": "object",
+ "required": [
+  "schema",
+  "schema_version",
+  "raw_path",
+  "shape",
+  "libraw",
+  "demosaic",
+  "highlight",
+  "user_sat",
+  "sat_rule",
+  "white",
+  "raw_max",
+  "flip",
+  "ex",
+  "neg_frac",
+  "keep_mean",
+  "make",
+  "model",
+  "face_mask_status",
+  "stage_seconds"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.decode_info"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "raw_path": {
+   "type": "string"
+  },
+  "shape": {
+   "type": "array",
+   "items": {
+    "type": "integer"
+   },
+   "minItems": 2,
+   "maxItems": 2,
+   "description": "[H, W] upright"
+  },
+  "libraw": {
+   "type": "string"
+  },
+  "demosaic": {
+   "const": "DHT"
+  },
+  "highlight": {
+   "const": "Clip"
+  },
+  "user_sat": {
+   "type": "number"
+  },
+  "sat_rule": {
+   "enum": [
+    "white_level",
+    "min_channel_max"
+   ]
+  },
+  "white": {
+   "type": "number"
+  },
+  "raw_max": {
+   "type": "number"
+  },
+  "flip": {
+   "type": "integer"
+  },
+  "ex": {
+   "type": "number"
+  },
+  "neg_frac": {
+   "type": "number"
+  },
+  "keep_mean": {
+   "type": "number"
+  },
+  "make": {
+   "type": "string"
+  },
+  "model": {
+   "type": "string"
+  },
+  "face_mask_status": {
+   "enum": [
+    "ok",
+    "no_face",
+    "models_missing"
+   ]
+  },
+  "faces": {
+   "type": "integer",
+   "minimum": 0,
+   "description": "W25 optional: number of detected faces"
+  },
+  "face_box": {
+   "type": [
+    "array",
+    "null"
+   ]
+  },
+  "face_window": {
+   "type": [
+    "array",
+    "null"
+   ]
+  },
+  "stage_seconds": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "number"
+   }
+  },
+  "peak_vram_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "tiles": {
+   "type": "object",
+   "description": "run_tiled_v4 stats per model: sec, tiles, overlap_diff_mean, overlap_diff_max"
+  }
+ }
+}

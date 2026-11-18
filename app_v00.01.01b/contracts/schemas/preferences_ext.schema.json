@@ -1,0 +1,59 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<app_dir>/preferences_ext.json (W25; preferences.json unchanged)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "schema_version",
+  "app_version",
+  "bokeh_protect",
+  "show_bokeh",
+  "face_detect"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.preferences_ext"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "app_version": {
+   "type": "string"
+  },
+  "bokeh_protect": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1
+  },
+  "show_bokeh": {
+   "type": "boolean"
+  },
+  "face_detect": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "min_score",
+    "min_rel_size",
+    "max_faces"
+   ],
+   "properties": {
+    "min_score": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "min_rel_size": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "max_faces": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 8
+    }
+   }
+  }
+ }
+}

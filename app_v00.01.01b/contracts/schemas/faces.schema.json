@@ -1,0 +1,82 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<frame>/faces.json (W25 sidecar)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "schema_version",
+  "updated_utc",
+  "faces"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.faces"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "updated_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "faces": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "index",
+     "box",
+     "score",
+     "rel_size",
+     "enabled",
+     "source",
+     "window",
+     "parsed"
+    ],
+    "properties": {
+     "index": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "box": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+     },
+     "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "rel_size": {
+      "type": "number",
+      "minimum": 0
+     },
+     "enabled": {
+      "type": "boolean"
+     },
+     "source": {
+      "type": "string",
+      "pattern": "^(auto|click)$"
+     },
+     "window": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+     },
+     "parsed": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}

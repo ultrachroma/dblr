@@ -1,0 +1,30 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<frame>/param_history.json (W25 sidecar; entry content defined by W31)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "schema_version",
+  "updated_utc",
+  "entries"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.param_history"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "updated_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "entries": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  }
+ }
+}

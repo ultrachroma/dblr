@@ -1,0 +1,52 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "<app_dir>/images_cache.json (no image data)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "schema_version",
+  "entries"
+ ],
+ "properties": {
+  "schema": {
+   "const": "deblur.images_cache"
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "entries": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "raw_path",
+     "frame_dir",
+     "processed_utc",
+     "model_output_bytes",
+     "missing"
+    ],
+    "properties": {
+     "raw_path": {
+      "type": "string"
+     },
+     "frame_dir": {
+      "type": "string"
+     },
+     "processed_utc": {
+      "type": "string",
+      "format": "date-time"
+     },
+     "model_output_bytes": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "missing": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}

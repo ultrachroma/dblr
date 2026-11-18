@@ -1,0 +1,124 @@
+{
+ "schema": "deblur.dependencies",
+ "schema_version": 1,
+ "source_doc": "docs/MODELS_AND_WEIGHTS.md (verified 2026-11-09) + spec section 10; G1 resolved 2026-11-11 (facexlib items removed); G2 resolved 2026-11-11 (single env .venv_motion)",
+ "items": [
+  {
+   "key": "mlwnet_w64_realblur_j",
+   "label": "MLWNet w64 RealBlur-J weights",
+   "rel_path": "v03/motion_cmp/weights/MLWNet/mlwnet_w64_A.pth",
+   "bytes": 380690009,
+   "sha256": "113ba87dab255b2ffdf9b8e5026d2d1b1c83d0a756f18c4d3db73ab52b34156c",
+   "features": [
+    "process"
+   ],
+   "source": {
+    "kind": "gdrive_file",
+    "id": "1lv3MCJgZUWgITUFNvgY8nU9YlpgE050W",
+    "tool": "gdown"
+   },
+   "note": "re-download test 2026-11-10: same size and hash, 10 s"
+  },
+  {
+   "key": "misc_realblur_j",
+   "label": "MISCFilter RealBlur_J weights",
+   "rel_path": "v03/motion_cmp/weights/MISCFilter/checkpoints/RealBlur_J.pth",
+   "bytes": 68870256,
+   "sha256": "6a17b8d26dfe467755c63d7b2aab7f3d0dc2b8125edc30d8c12a475f71256a51",
+   "features": [
+    "process"
+   ],
+   "source": {
+    "kind": "gdrive_folder_zip",
+    "folder_url": "https://drive.google.com/drive/folders/1M-Sc_u97vTQskfO6VMzPghb8LnerP8Id",
+    "archive_name": "checkpoints.zip",
+    "archive_bytes": 178752276,
+    "archive_sha256": "4972e758f2fbc0e9ea5007b1fb3170e5872efd4622c371526cca26ae967583ff",
+    "member": "RealBlur_J.pth"
+   },
+   "status": "UNVERIFIED_ROUTE",
+   "note": "folder-download route never re-tested; member path inside the zip not recorded (gap G7)"
+  },
+  {
+   "key": "face_parsing_segformer_onnx",
+   "label": "Face parsing SegFormer ONNX",
+   "rel_path": "v03/motion_cmp/weights/face_parsing/model.onnx",
+   "bytes": 340316611,
+   "sha256": "6d4e67af60ff78184745ebf74cc15163c0adc27d45cdeba31e3a03d1096fb8c3",
+   "features": [
+    "face_mask"
+   ],
+   "source": {
+    "kind": "hf_file",
+    "repo": "jonathandinu/face-parsing",
+    "path": "onnx/model.onnx",
+    "extra": [
+     "config.json",
+     "preprocessor_config.json"
+    ]
+   },
+   "note": "USER decision 2026-11-11 (G1): app face mask; single pass, input 768"
+  },
+  {
+   "key": "insightface_buffalo_l_det",
+   "label": "Face detection insightface buffalo_l det_10g",
+   "rel_path": "v03/motion_cmp/weights/insightface/models/buffalo_l/det_10g.onnx",
+   "bytes": 16923827,
+   "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+   "features": [
+    "face_mask"
+   ],
+   "source": {
+    "kind": "none",
+    "reason": "exact URL not recorded (MODELS_AND_WEIGHTS marks U); non-commercial licence"
+   },
+   "status": "NOT_DOWNLOADABLE",
+   "note": "USER decision 2026-11-11 (G1); only det_10g is loaded (allowed_modules=['detection']); no recorded source"
+  },
+  {
+   "key": "repo_mlwnet",
+   "label": "MLWNet code",
+   "rel_path": "v03/motion_cmp/repos/MLWNet",
+   "bytes": null,
+   "sha256": null,
+   "features": [
+    "process"
+   ],
+   "source": {
+    "kind": "git",
+    "url": "https://github.com/thqiu0419/MLWNet.git",
+    "commit": "523d164b21b88004962a770c11da9b59da996638"
+   }
+  },
+  {
+   "key": "repo_miscfilter",
+   "label": "MISCFilter code",
+   "rel_path": "v03/motion_cmp/repos/MISCFilter",
+   "bytes": null,
+   "sha256": null,
+   "features": [
+    "process"
+   ],
+   "source": {
+    "kind": "git",
+    "url": "https://github.com/ChengxuLiu/MISCFilter.git",
+    "commit": "aca59a8884cdf91f894dd0e7ca9f2527e4c9fd74"
+   },
+   "note": "v04 also relies on the local PyTorch port of the cupy AdaCoF kernel; a fresh clone lacks it (gap G8)"
+  },
+  {
+   "key": "python_env_motion",
+   "label": ".venv_motion Python env",
+   "rel_path": "v03/motion_cmp/.venv_motion/Scripts/python.exe",
+   "bytes": null,
+   "sha256": null,
+   "features": [
+    "python_env"
+   ],
+   "source": {
+    "kind": "none",
+    "reason": "not downloadable by the app; rebuild per docs/MODELS_AND_WEIGHTS.md"
+   }
+  }
+ ]
+}
